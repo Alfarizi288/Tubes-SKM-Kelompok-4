@@ -12,11 +12,11 @@ Konveyor pemilah pisang berbasis ESP32. Kecepatan motor DC dijaga dengan kendali
 
 ### Diagram blok
 
-![Diagram blok kendali PID closed-loop](diagram/diagram-blok-hitam-putih.png)
+![Diagram blok sistem kendali loop tertutup PID](diagram/Diagram%20blok%20sistem%20kendali%20loop%20tertutup%20PID.png)
 
 ### Flowchart kendali PID
 
-![Flowchart kendali PID](diagram/flowchart-hitam-putih.png)
+![Flowchart sistem kendali loop tertutup PID](diagram/Flowchart%20sistem%20kendali%20loop%20tertutup%20PID.png)
 
 ## Komponen dan pin
 
